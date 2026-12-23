@@ -22,7 +22,7 @@
 
 Скопируйте шаблон [классификации](templates/classification_template.ipynb) или [регрессии](templates/regression_template.ipynb) вместе с [функциями подготовки данных](templates/ml_tools.py). Шаблоны позволяют сравнить простую модель с константным прогнозом, разобрать ошибки на проверочных фолдах и проверить идею для нового признака. Поиск параметров и финальная проверка включаются отдельно. Подробнее в [инструкции к шаблонам](templates/README.ru.md).
 
-Полное сравнение моделей на Titanic вынесено в самостоятельный проект `titanic-survival-prediction`. В [исходном Pull Request](https://github.com/maxkirbaba/projects/pull/1) видно, почему после проверки нейросети на PyTorch итоговой моделью осталась логистическая регрессия.
+Полное сравнение моделей на Titanic вынесено в самостоятельный проект [titanic-survival-prediction](https://github.com/maxkirbaba/titanic-survival-prediction/blob/main/README.ru.md). В [исходном Pull Request](https://github.com/maxkirbaba/machine-learning-practice/pull/1) видно, почему после проверки нейросети на PyTorch итоговой моделью осталась логистическая регрессия.
 
 ## Как запустить
 

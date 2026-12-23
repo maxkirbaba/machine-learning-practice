@@ -9,7 +9,7 @@
 | Научиться сравнивать признаки на Titanic | [classification_template.ipynb](classification_template.ipynb) |
 | Перенести подход на цены домов | [regression_template.ipynb](regression_template.ipynb) |
 | Посмотреть, как работают подготовка данных, сравнение и важность признаков | [ml_tools.py](ml_tools.py) |
-| Посмотреть пример с проверкой гипотез и подбором параметров | [Проект Titanic](https://github.com/maxkirbaba/projects/blob/c7464b0ee4f549008df91d2c15745adfe56d7cb3/titanik_project_2/README.md) |
+| Посмотреть пример с проверкой гипотез и подбором параметров | [Проект Titanic](https://github.com/maxkirbaba/titanic-survival-prediction/blob/main/README.ru.md) |
 
 ## Запуск
 
@@ -82,6 +82,6 @@ python -m pip install -r requirements.txt
 
 ## Перед публикацией
 
-Возьми [README Titanic](https://github.com/maxkirbaba/projects/blob/c7464b0ee4f549008df91d2c15745adfe56d7cb3/titanik_project_2/README.md) как образец. В начале дай задачу и главный результат, затем таблицу сравнений, обоснование выбора, ограничение, источник данных и точный порядок запуска. Сохрани короткие выводы под таблицами ноутбука. Удали лишние распечатки и абсолютные пути.
+Возьми [README Titanic](https://github.com/maxkirbaba/titanic-survival-prediction/blob/main/README.ru.md) как образец. В начале дай задачу и главный результат, затем таблицу сравнений, обоснование выбора, ограничение, источник данных и точный порядок запуска. Сохрани короткие выводы под таблицами ноутбука. Удали лишние распечатки и абсолютные пути.
 
 Проверь **Restart Kernel and Run All**. Добавляй в Git поимённо README, итоговый ноутбук, используемые модули, зависимости и `.gitignore`. Перед коммитом посмотри `git diff --cached --stat`. Оставь локально черновики, окружение, исходные данные с ограничениями на распространение и сгенерированные файлы.

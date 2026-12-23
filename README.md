@@ -22,7 +22,7 @@ A collection of 14 Python notebooks on supervised learning. The exercises start 
 
 Copy the [classification](templates/classification_template.ipynb) or [regression](templates/regression_template.ipynb) template and its [preprocessing helpers](templates/ml_tools.py). Both templates compare a dummy model with a baseline, inspect out-of-fold errors and evaluate a feature on fixed folds. Model tuning and final holdout evaluation are optional. See the [template guide](templates/README.md).
 
-The full Titanic model comparison is a separate project, `titanic-survival-prediction`. The [original experiment and results](https://github.com/maxkirbaba/projects/pull/1) document why logistic regression was retained after testing a PyTorch network.
+The full Titanic model comparison is a separate project, [titanic-survival-prediction](https://github.com/maxkirbaba/titanic-survival-prediction). The [original experiment and results](https://github.com/maxkirbaba/machine-learning-practice/pull/1) document why logistic regression was retained after testing a PyTorch network.
 
 ## Run locally
 

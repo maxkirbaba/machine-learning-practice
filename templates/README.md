@@ -6,7 +6,7 @@ Choose [classification](classification_template.ipynb) for a binary target or [r
 
 ## Run an example
 
-Use the repository environment or install the smaller [template requirements](requirements.txt) with `python -m pip install -r templates/requirements.txt` from the repository root. Start the kernel in the repository root or this directory. The defaults use Titanic for classification and House Prices for regression.
+Use the repository environment or install the smaller [template requirements](requirements.txt) with `python -m pip install -r templates/requirements.txt` from the repository root. Start the kernel in the repository root or this directory. The defaults use [Titanic](https://github.com/maxkirbaba/titanic-survival-prediction) for classification and House Prices for regression.
 
 | Sections | Action | What to check |
 |---|---|---|
